@@ -380,6 +380,8 @@ img {
   background-color: var(--body-color);
   padding: 1.25rem 1.25rem 1.5rem;
   display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100%;
   row-gap: .75rem;
 }
 
@@ -418,10 +420,13 @@ img {
 
 .work__img-box {
   overflow: hidden;
+  aspect-ratio: 16 / 10;
 }
 
 .work__img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
   transition: transform .4s;
 }
 
@@ -1243,12 +1248,6 @@ img {
     gap: 1.5rem;
   }
 
-  .work__card:last-child {
-    grid-column: 1 / -1;
-    width: calc(50% - .75rem);
-    justify-self: center;
-  }
-
   .services__container {
     grid-template-columns: repeat(2, 1fr);
     gap: 3rem 2rem;
@@ -1357,10 +1356,6 @@ img {
 
   .work__card {
     padding: 1.5rem 1.5rem 2rem;
-  }
-
-  .work__card:last-child {
-    width: calc(50% - 1rem);
   }
 
   /* Info */
